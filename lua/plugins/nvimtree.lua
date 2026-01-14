@@ -1,3 +1,4 @@
+vim.keymap.set("n", "<F3>", ":NvimTreeToggle<CR>")
 return {
   "nvim-tree/nvim-tree.lua",
   lazy = false,
