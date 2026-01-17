@@ -7,5 +7,6 @@ return {
   },
   config = function()
       require("nvim-tree").setup({})
+      require("nvim-web-devicons").setup({})
   end,
 }
