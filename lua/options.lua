@@ -1,4 +1,4 @@
--- Allow virtual text
+-- Allow virtual text + display underneath if on current line
 vim.diagnostic.config({
   virtual_text = true,
   virtual_lines = { current_line = true },
