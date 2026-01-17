@@ -6,8 +6,12 @@ return {
     },
     opts = {
         ensure_installed = {
+            -- Python
             "ruff",
-            "basedpyright"
+            "basedpyright",
+            -- Rust
+            "rust-analyzer",
+            "rustfmt"
         }
     } 
 }
