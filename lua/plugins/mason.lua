@@ -1,17 +1,4 @@
 return {
-    'mason-org/mason-lspconfig.nvim',
-    dependencies = {
-        {"mason-org/mason.nvim", opts = {}},
-        "neovim/nvim-lspconfig"
-    },
-    opts = {
-        ensure_installed = {
-            -- Python
-            "ruff",
-            "basedpyright",
-            -- Rust
-            "rust-analyzer",
-            "rustfmt"
-        }
-    } 
+    -- To use, :Mason and install whatever LSP you want
+    "mason-org/mason.nvim", opts = {}
 }
