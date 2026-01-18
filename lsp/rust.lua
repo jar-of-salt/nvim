@@ -1,7 +1,13 @@
 return {
     cmd = { 'rust-analyzer' },
-    filetypes = { 'rs' },
-    -- on_attach = function(client)
-    --     nil
-    -- end
+    capabilities = capabilities,
+    filetypes = { 'rust' },
+    on_attach = function(client)
+        client.server_capabilities.semanticTokensProvider = nil
+        vim.api.nvim_create_autocmd('BufWritePre', {
+            callback = function(args)
+                vim.cmd[[RustFmt]]
+            end
+        })
+    end
 }
