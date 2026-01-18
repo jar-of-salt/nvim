@@ -12,3 +12,6 @@ require('config.lazy')
 require('mappings')
 require('pure-text')
 require('dev')
+
+-- TODO: fix indentation in visual mode kicking you out 
+-- after a single indentation
