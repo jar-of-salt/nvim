@@ -1,5 +1,8 @@
 return {
-    "UtkarshVerma/molokai.nvim",
+    "fabius/molokai.nvim",
+    dependencies = {
+        "rktjmp/lush.nvim"
+    },
     lazy = false,
     priority = 1000,
     opts = {},
